@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.reto.reactivo.domain.service.CrearTecnologiaServiceTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-03-06T17:57:24" hostname="192.168.1.7" time="0.617">
+  <properties/>
+  <testcase name="crearTecnologia_nombreInvalido_lanzaExcepcionEnConstructor()" classname="com.reto.reactivo.domain.service.CrearTecnologiaServiceTest" time="0.611"/>
+  <testcase name="crearTecnologia_exito()" classname="com.reto.reactivo.domain.service.CrearTecnologiaServiceTest" time="0.003"/>
+  <testcase name="crearTecnologia_nombreDuplicado_lanzaExcepcion()" classname="com.reto.reactivo.domain.service.CrearTecnologiaServiceTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
